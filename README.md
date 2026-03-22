@@ -1,3 +1,10 @@
 ## RDLrpl
 
-- All repositories are currently WIP. I will make them public when they are ready.
+### Skils:
+- Go
+- Rust
+- Python
+- Kotlin
+- JS
+
+I am from *RUSSIA*
